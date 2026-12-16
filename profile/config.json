@@ -1,0 +1,229 @@
+{
+  "username": "mishabvibes",
+  "name": "MISHAB",
+  "fullName": "Mishab Nk",
+  "role": "Full-stack developer building websites & custom apps",
+  "tagline": "Full-Stack Alchemist · App Magician",
+  "location": "Palakkad, Kerala, India",
+  "status": "Open to freelance projects",
+  "about": [
+    {
+      "message": "feat: building CRM and enquiry-tracking apps for everyday work",
+      "date": "today"
+    },
+    {
+      "message": "learn: Next.js full-stack, scalable and performant web apps",
+      "date": "this week"
+    },
+    {
+      "message": "ship: FunoonFiesta, an art-fest result management system",
+      "date": "recently"
+    },
+    {
+      "message": "init: wrote my first line of code and never really stopped",
+      "date": "day one"
+    }
+  ],
+  "stack": [
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Next.js",
+      "icon": "siNextdotjs"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "siTailwindcss"
+    },
+    {
+      "name": "Vite",
+      "icon": "siVite"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "siExpress"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "Django",
+      "icon": "siDjango"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "siMongodb"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "MySQL",
+      "icon": "siMysql"
+    },
+    {
+      "name": "Firebase",
+      "icon": "siFirebase"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "Figma",
+      "icon": "siFigma"
+    }
+  ],
+  "projects": [
+    {
+      "name": "FunoonFiesta",
+      "url": "https://github.com/mishabvibes/FunoonFiesta",
+      "description": "Art fest result management system: publish, track and share event results in one place.",
+      "language": "JavaScript",
+      "tags": [
+        "results",
+        "art-fest",
+        "web-app"
+      ]
+    },
+    {
+      "name": "IT-Stock-Management-System",
+      "url": "https://github.com/mishabvibes/IT-Stock-Management-System",
+      "description": "Keeps track of IT stock and equipment so nothing goes missing between desks.",
+      "language": "Python",
+      "tags": [
+        "inventory",
+        "stock",
+        "admin"
+      ]
+    },
+    {
+      "name": "Ai_Habeebi_python",
+      "url": "https://github.com/mishabvibes/Ai_Habeebi_python",
+      "description": "A Python desktop assistant with an Eel-powered web interface and sound playback.",
+      "language": "Python",
+      "tags": [
+        "python",
+        "eel",
+        "assistant"
+      ]
+    },
+    {
+      "name": "chat-app",
+      "url": "https://github.com/mishabvibes/chat-app",
+      "description": "A chat application built with JavaScript, for talking to people without the noise.",
+      "language": "JavaScript",
+      "tags": [
+        "chat",
+        "javascript",
+        "web-app"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "mishab-dev.vercel.app",
+      "url": "https://mishab-dev.vercel.app",
+      "icon": "globe"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/mishab-nk",
+      "url": "https://linkedin.com/in/mishab-nk",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@heymishab",
+      "url": "https://instagram.com/heymishab",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "Email",
+      "handle": "md.mishab124@gmail.com",
+      "url": "mailto:md.mishab124@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F7FBF8",
+      "border": "#CDE3D6",
+      "text": "#06261B",
+      "text2": "#5A7B6E",
+      "panel": "#EDF6F1",
+      "accent": "#0B8F5E",
+      "gold": "#F59E0B",
+      "levels": [
+        "#E3EFE8",
+        "#B6EBCF",
+        "#5ED6A0",
+        "#10A56D",
+        "#05603F"
+      ],
+      "photo": [
+        "#CDEFDD",
+        "#7ADDB0",
+        "#10A56D",
+        "#05603F",
+        "#032E20"
+      ],
+      "langs": [
+        "#047857",
+        "#10B981",
+        "#0891B2",
+        "#84CC16",
+        "#F59E0B",
+        "#94A3B8"
+      ]
+    },
+    "dark": {
+      "card": "#08130F",
+      "border": "#17342B",
+      "text": "#E6FBF1",
+      "text2": "#86AFA0",
+      "panel": "#0D1E18",
+      "accent": "#34D399",
+      "gold": "#FBBF24",
+      "levels": [
+        "#10231C",
+        "#0C4D36",
+        "#0F7F57",
+        "#10B981",
+        "#5BF2B5"
+      ],
+      "photo": [
+        "#116048",
+        "#14946C",
+        "#10B981",
+        "#5BF2B5",
+        "#D3FFEC"
+      ],
+      "langs": [
+        "#5BF2B5",
+        "#10B981",
+        "#22D3EE",
+        "#A3E635",
+        "#FBBF24",
+        "#64748B"
+      ]
+    }
+  }
+}
